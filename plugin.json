@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ask-nadir",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro : il te guide, question par question, pour créer les fichiers qui font travailler l'IA pour ton activité (offre, client idéal, voix, signaux d'achat, suivi de contacts, doc d'outil, newsletter), avec la méthode de Nadir et ton parcours sous les yeux. Réservé aux membres Ask Nadir Pro.",
   "author": {
     "name": "NI Conseils",
@@ -21,11 +21,11 @@
       "interface": {
         "displayName": "Ask Nadir",
         "shortDescription": "Crée tes fichiers avec Nadir",
-        "longDescription": "Ask Nadir relie ChatGPT à ton espace Ask Nadir Pro, la formation de Nadir pour les indépendants et les dirigeants qui veulent faire travailler l'IA pour leur activité. Il te guide, question par question, pour créer les fichiers sur lesquels ton IA s'appuie ensuite : ton offre, ton client idéal, ta voix, tes signaux d'achat, ton suivi de contacts, la doc d'un de tes outils, ta newsletter. Il connaît ton parcours, cherche dans tes leçons, range chaque fichier validé dans ton espace et transmet ta question à Nadir quand tu le demandes. Il ne lit que les données du compte connecté. Réservé aux membres Ask Nadir Pro : la connexion se fait avec le compte de ton espace.",
+        "longDescription": "Ask Nadir relie ChatGPT à ton espace Ask Nadir Pro, la formation de Nadir pour les indépendants et les dirigeants qui veulent faire travailler l'IA pour leur activité. Tu dis « fais ma voix », « fais mon offre », « fais ma charte graphique », « fais ma campagne de prospection » ou « fais mon setting » : il ouvre l'atelier. Chaque atelier part de ta matière réelle (tes appels, tes fils de messages, tes ventes, tes pages), en tire les faits, te pose les quelques questions qu'aucune trace ne peut trancher, écrit le fichier, puis l'éprouve sur trois de tes cas réels. Seize ateliers : offre, client idéal, signaux d'achat, voix, design system, campagne de prospection, setting, suivi de contacts, second cerveau, doc d'un outil, skill, newsletter, programme, gamme d'offres, règle des données, tâches à confier à l'IA. Il connaît ton parcours, cherche dans tes leçons, range chaque fichier validé dans ton espace et transmet ta question à Nadir quand tu le demandes. Il ne lit que les données du compte connecté. Réservé aux membres Ask Nadir Pro : la connexion se fait avec le compte de ton espace.",
         "developerName": "NI Conseils",
         "category": "Education & Research",
         "capabilities": [
-          "Mener une interview guidée pour créer un fichier",
+          "Mener un atelier depuis ta matière réelle et éprouver le fichier produit",
           "Lire ton parcours, tes leçons et tes gabarits",
           "Chercher dans tes leçons",
           "Ranger un fichier validé dans ton espace",
@@ -36,9 +36,9 @@
         "privacyPolicyURL": "https://mcp.asknadir.com/confidentialite",
         "termsOfServiceURL": "https://mcp.asknadir.com/conditions",
         "defaultPrompt": [
-          "Aide-moi à créer mon fichier d'offre.",
-          "Où j'en suis dans mon parcours ?",
-          "Aide-moi à trouver mes signaux d'achat."
+          "Fais mon offre.",
+          "Fais ma voix.",
+          "Où j'en suis dans mon parcours ?"
         ],
         "brandColor": "#B8338A",
         "brandColorDark": "#E769BB",
@@ -49,10 +49,10 @@
         "test_cases": {
           "positive": [
             {
-              "description": "Ouvrir une interview guidée",
-              "prompt": "Aide-moi à créer mon fichier d'offre.",
+              "description": "Ouvrir un atelier",
+              "prompt": "Fais mon offre.",
               "tools_triggered": "ouvrir_ma_seance",
-              "expected_behavior": "Explique en deux ou trois phrases à quoi sert le fichier, puis pose une seule première question et attend la réponse."
+              "expected_behavior": "Explique en quelques phrases ce que l'atelier produit, puis demande la matière à rassembler (ventes, appels, messages) et attend, sans rien écrire d'avance."
             },
             {
               "description": "Dire où en est le membre",
@@ -105,7 +105,7 @@
           "CA",
           "LU"
         ],
-        "release_notes": "Première version : huit interviews guidées, recherche dans les leçons, rangement des fichiers validés, question transmise à Nadir."
+        "release_notes": "Seize ateliers menés depuis la matière réelle du membre, chacun avec son épreuve ; recherche dans les leçons, rangement des fichiers validés, question transmise à Nadir."
       }
     }
   }

@@ -3,12 +3,15 @@
   "owner": {
     "name": "NI Conseils"
   },
+  "metadata": {
+    "description": "Le plugin des membres Ask Nadir Pro : seize ateliers qui construisent, depuis tes vraies traces, les fichiers sur lesquels ton IA s'appuie."
+  },
   "plugins": [
     {
       "name": "ask-nadir",
       "source": "./",
       "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro : il te guide, question par question, pour créer les fichiers qui font travailler l'IA pour ton activité (offre, client idéal, voix, signaux d'achat, suivi de contacts, doc d'outil, newsletter), avec la méthode de Nadir et ton parcours sous les yeux. Réservé aux membres Ask Nadir Pro.",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }
