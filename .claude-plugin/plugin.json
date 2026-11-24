@@ -1,7 +1,7 @@
 {
   "name": "ask-nadir",
-  "version": "1.1.0",
-  "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro : il te guide, question par question, pour créer les fichiers qui font travailler l'IA pour ton activité (offre, client idéal, voix, signaux d'achat, suivi de contacts, doc d'outil, newsletter), avec la méthode de Nadir et ton parcours sous les yeux. Réservé aux membres Ask Nadir Pro.",
+  "version": "1.1.1",
+  "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro. Dis « fais ma voix », « fais mon offre », « fais ma charte graphique », « fais ma campagne de prospection » ou « fais mon setting » : il ouvre l'atelier, part de ta matière réelle (appels, messages, ventes), écrit le fichier et l'éprouve sur tes cas. Seize ateliers, avec la méthode de Nadir et ton parcours sous les yeux. Réservé aux membres Ask Nadir Pro.",
   "author": {
     "name": "NI Conseils",
     "url": "https://asknadir.com"
