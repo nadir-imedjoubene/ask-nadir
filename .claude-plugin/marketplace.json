@@ -1,0 +1,14 @@
+{
+  "name": "ask-nadir",
+  "owner": {
+    "name": "NI Conseils"
+  },
+  "plugins": [
+    {
+      "name": "ask-nadir",
+      "source": "./",
+      "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro : il te guide, question par question, pour créer les fichiers qui font travailler l'IA pour ton activité (offre, client idéal, voix, signaux d'achat, suivi de contacts, doc d'outil, newsletter), avec la méthode de Nadir et ton parcours sous les yeux. Réservé aux membres Ask Nadir Pro.",
+      "version": "1.0.0"
+    }
+  ]
+}

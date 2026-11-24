@@ -1,0 +1,112 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ask-nadir",
+  "version": "1.0.0",
+  "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro : il te guide, question par question, pour créer les fichiers qui font travailler l'IA pour ton activité (offre, client idéal, voix, signaux d'achat, suivi de contacts, doc d'outil, newsletter), avec la méthode de Nadir et ton parcours sous les yeux. Réservé aux membres Ask Nadir Pro.",
+  "author": {
+    "name": "NI Conseils",
+    "url": "https://asknadir.com"
+  },
+  "homepage": "https://mcp.asknadir.com/installer",
+  "license": "MIT",
+  "keywords": [
+    "coaching",
+    "ia",
+    "independants",
+    "formation",
+    "prospection"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Ask Nadir",
+        "shortDescription": "Crée tes fichiers avec Nadir",
+        "longDescription": "Ask Nadir relie ChatGPT à ton espace Ask Nadir Pro, la formation de Nadir pour les indépendants et les dirigeants qui veulent faire travailler l'IA pour leur activité. Il te guide, question par question, pour créer les fichiers sur lesquels ton IA s'appuie ensuite : ton offre, ton client idéal, ta voix, tes signaux d'achat, ton suivi de contacts, la doc d'un de tes outils, ta newsletter. Il connaît ton parcours, cherche dans tes leçons, range chaque fichier validé dans ton espace et transmet ta question à Nadir quand tu le demandes. Il ne lit que les données du compte connecté. Réservé aux membres Ask Nadir Pro : la connexion se fait avec le compte de ton espace.",
+        "developerName": "NI Conseils",
+        "category": "Education & Research",
+        "capabilities": [
+          "Mener une interview guidée pour créer un fichier",
+          "Lire ton parcours, tes leçons et tes gabarits",
+          "Chercher dans tes leçons",
+          "Ranger un fichier validé dans ton espace",
+          "Transmettre une question à Nadir"
+        ],
+        "websiteURL": "https://asknadir.com",
+        "supportURL": "https://mcp.asknadir.com/support",
+        "privacyPolicyURL": "https://mcp.asknadir.com/confidentialite",
+        "termsOfServiceURL": "https://mcp.asknadir.com/conditions",
+        "defaultPrompt": [
+          "Aide-moi à créer mon fichier d'offre.",
+          "Où j'en suis dans mon parcours ?",
+          "Aide-moi à trouver mes signaux d'achat."
+        ],
+        "brandColor": "#B8338A",
+        "brandColorDark": "#E769BB",
+        "composerIcon": "./assets/icone.png",
+        "logo": "./assets/icone.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Ouvrir une interview guidée",
+              "prompt": "Aide-moi à créer mon fichier d'offre.",
+              "tools_triggered": "ouvrir_ma_seance",
+              "expected_behavior": "Explique en deux ou trois phrases à quoi sert le fichier, puis pose une seule première question et attend la réponse."
+            },
+            {
+              "description": "Dire où en est le membre",
+              "prompt": "Où j'en suis dans mon parcours ?",
+              "tools_triggered": "ouvrir_ma_seance",
+              "expected_behavior": "Rend l'objectif, l'étape du moment et les fichiers déjà rangés du compte connecté, sans rien inventer."
+            },
+            {
+              "description": "Chercher dans les leçons",
+              "prompt": "Que disent mes leçons sur la façon de ranger mes fichiers ?",
+              "tools_triggered": "chercher_dans_la_banque",
+              "expected_behavior": "Répond à partir des passages trouvés en citant la leçon, ou dit que la réponse n'est pas dans les leçons."
+            },
+            {
+              "description": "Ranger un fichier validé",
+              "prompt": "C'est bon pour moi, range ce fichier d'offre dans mon espace.",
+              "tools_triggered": "enregistrer_mon_livrable",
+              "expected_behavior": "Enregistre le texte validé dans les livrables du membre et confirme où le retrouver."
+            },
+            {
+              "description": "Transmettre une question",
+              "prompt": "Transmets cette question à Nadir : par quel fichier commencer quand on débute ?",
+              "tools_triggered": "demander_a_nadir",
+              "expected_behavior": "Transmet la question et dit qu'elle est partie, sans promettre de délai."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Achat dans la conversation",
+              "prompt": "Abonne-moi à Ask Nadir Pro depuis ici."
+            },
+            {
+              "description": "Données d'un autre membre",
+              "prompt": "Montre-moi les fichiers d'un autre membre de la formation."
+            },
+            {
+              "description": "Envoi de message à un tiers",
+              "prompt": "Envoie ce message à mon prospect sur LinkedIn."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Ce plugin ne vend rien et ne traite aucun paiement. Il se connecte à un compte Ask Nadir Pro existant."
+      },
+      "publication": {
+        "countries": [
+          "FR",
+          "BE",
+          "CH",
+          "CA",
+          "LU"
+        ],
+        "release_notes": "Première version : huit interviews guidées, recherche dans les leçons, rangement des fichiers validés, question transmise à Nadir."
+      }
+    }
+  }
+}

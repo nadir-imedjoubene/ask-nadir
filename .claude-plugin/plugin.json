@@ -1,0 +1,18 @@
+{
+  "name": "ask-nadir",
+  "version": "1.0.0",
+  "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro : il te guide, question par question, pour créer les fichiers qui font travailler l'IA pour ton activité (offre, client idéal, voix, signaux d'achat, suivi de contacts, doc d'outil, newsletter), avec la méthode de Nadir et ton parcours sous les yeux. Réservé aux membres Ask Nadir Pro.",
+  "author": {
+    "name": "NI Conseils",
+    "url": "https://asknadir.com"
+  },
+  "homepage": "https://mcp.asknadir.com/installer",
+  "license": "MIT",
+  "keywords": [
+    "coaching",
+    "ia",
+    "independants",
+    "formation",
+    "prospection"
+  ]
+}
