@@ -14,5 +14,7 @@
     "independants",
     "formation",
     "prospection"
-  ]
+  ],
+  "icon": "./assets/icone.png",
+  "privacyPolicyUrl": "https://asknadir.com/confidentialite"
 }
