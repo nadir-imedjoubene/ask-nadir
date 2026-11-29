@@ -1,6 +1,6 @@
 ---
 name: creer-mon-suivi-de-contacts
-description: "Mène l'atelier « Créer mon suivi de contacts » d'Ask Nadir Pro, à la manière de Nadir : Un suivi de contacts à la qualité de celui de Nadir : une fiche par personne, à qui est la balle, la prochaine action datée, la température prouvée, les relances. Produit la bible de ton suivi et le relevé de tes relations en cours, depuis tes contacts et tes dernières conversations. À utiliser quand la personne dit « fais mon suivi de contacts », « fais mon CRM », « crée mon suivi de contacts », « fais mon suivi de prospects », « organise mes contacts », « je perds des prospects de vue », « mets en place mon suivi de clients », « j'oublie de relancer mes contacts », ou veut créer ou reprendre ce fichier."
+description: "Mène l'atelier « Créer mon suivi de contacts » d'Ask Nadir Pro, à la manière de Nadir : Un suivi de contacts à la qualité de celui des pros : une fiche par personne, à qui est la balle, la prochaine action datée, la température prouvée, les relances. Produit la bible de ton suivi et le relevé de tes relations en cours, depuis tes contacts et tes dernières conversations. À utiliser quand la personne dit « fais mon suivi de contacts », « fais mon CRM », « crée mon suivi de contacts », « fais mon suivi de prospects », « organise mes contacts », « je perds des prospects de vue », « mets en place mon suivi de clients », « j'oublie de relancer mes contacts », ou veut créer ou reprendre ce fichier."
 ---
 
 # Créer mon suivi de contacts

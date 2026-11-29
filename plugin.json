@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ask-nadir",
-  "version": "1.1.1",
-  "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro. Dis « fais ma voix », « fais mon offre », « fais ma charte graphique », « fais ma campagne de prospection » ou « fais mon setting » : il ouvre l'atelier, part de ta matière réelle (appels, messages, ventes), écrit le fichier et l'éprouve sur tes cas. Seize ateliers, avec la méthode de Nadir et ton parcours sous les yeux. Réservé aux membres Ask Nadir Pro.",
+  "version": "1.2.0",
+  "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro. Dis « fais ma voix », « fais mon offre », « fais ma charte graphique », « fais ma campagne de prospection » ou « fais mon setting » : il ouvre l'atelier, part de ta matière réelle (appels, messages, ventes), écrit le fichier et l'éprouve sur tes cas. Seize ateliers et un coaching IA ponctuel, avec la méthode de Nadir, sur n'importe quel problème de ton activité. Réservé aux membres Ask Nadir Pro.",
   "author": {
     "name": "NI Conseils",
     "url": "https://asknadir.com"
@@ -31,7 +31,7 @@
           "Ranger un fichier validé dans ton espace",
           "Transmettre une question à Nadir"
         ],
-        "websiteURL": "https://asknadir.com",
+        "websiteURL": "https://mcp.asknadir.com/installer",
         "supportURL": "https://mcp.asknadir.com/support",
         "privacyPolicyURL": "https://mcp.asknadir.com/confidentialite",
         "termsOfServiceURL": "https://mcp.asknadir.com/conditions",
@@ -46,6 +46,15 @@
         "logo": "./assets/icone.png"
       },
       "review": {
+        "prompts": [
+          "Fais mon offre.",
+          "Fais ma voix.",
+          "Fais ma charte graphique.",
+          "Fais ma campagne de prospection.",
+          "Fais mon setting.",
+          "Où j'en suis dans mon parcours ?",
+          "Que disent mes leçons sur la façon de ranger mes fichiers ?"
+        ],
         "test_cases": {
           "positive": [
             {

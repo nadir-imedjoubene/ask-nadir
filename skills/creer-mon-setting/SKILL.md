@@ -1,6 +1,6 @@
 ---
 name: creer-mon-setting
-description: "Mène l'atelier « Créer mon setting » d'Ask Nadir Pro, à la manière de Nadir : Un cadre de conversation écrit, tiré de tes vrais fils gagnés et éteints : les étapes, ce qu'on cherche à chacune, tes angles, tes règles, ta table d'objections. Il sert à écrire le message suivant de n'importe quel fil. Il part de Mon offre et de Ma voix. Rien n'est envoyé. À utiliser quand la personne dit « fais mon setting », « fais mes messages de prospection », « créer mon setting », « répondre à mes prospects qui me répondent », « mener mes conversations jusqu'au rendez-vous », « gérer mes objections », « préparer la réponse à ce message », « mon cadre de conversation de vente », ou veut créer ou reprendre ce fichier."
+description: "Mène l'atelier « Créer mon setting » d'Ask Nadir Pro, à la manière de Nadir : Un cadre de conversation écrit, tiré de tes vrais fils gagnés et éteints : qui tu aides, ton arbre du signal au rendez-vous, tes trois planchers, ta table de réponses en bulles de ta main, tes relances. Il sert à écrire le message suivant de n'importe quel fil. Rien n'est envoyé. À utiliser quand la personne dit « fais mon setting », « fais mes messages de prospection », « créer mon setting », « répondre à mes prospects qui me répondent », « mener mes conversations jusqu'au rendez-vous », « gérer mes objections », « préparer la réponse à ce message », « mon cadre de conversation de vente », ou veut créer ou reprendre ce fichier."
 ---
 
 # Créer mon setting
