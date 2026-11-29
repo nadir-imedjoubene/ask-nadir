@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ask-nadir",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro. Dis « fais ma voix », « fais mon offre », « fais ma charte graphique », « fais ma campagne de prospection » ou « fais mon setting » : il ouvre l'atelier, part de ta matière réelle (appels, messages, ventes), écrit le fichier et l'éprouve sur tes cas. Seize ateliers et un coaching IA ponctuel, avec la méthode de Nadir, sur n'importe quel problème de ton activité. Réservé aux membres Ask Nadir Pro.",
   "author": {
     "name": "NI Conseils",

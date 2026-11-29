@@ -1,6 +1,6 @@
 ---
 name: creer-mon-fichier-offre
-description: "Mène l'atelier « Créer mon fichier d'offre » d'Ask Nadir Pro, à la manière de Nadir : Un fichier d'offre que ton IA relit avant d'écrire en ton nom : le moment où quelqu'un a besoin de toi, sa douleur dite avec ses mots, ce que ça lui coûte, l'alternative qu'il envisageait. Bâti sur tes dernières ventes et tes ventes perdues. À utiliser quand la personne dit « fais mon offre », « fais mon fichier d'offre », « écris mon offre », « je n'arrive pas à expliquer ce que je vends », « aide-moi à poser mon offre », « mon offre ne se vend pas », « je veux que mon IA sache vendre mon offre », ou veut créer ou reprendre ce fichier."
+description: "Mène l'atelier « Créer mon fichier d'offre » d'Ask Nadir Pro, à la manière de Nadir : Un fichier d'offre que ton IA relit avant d'écrire en ton nom : le moment où quelqu'un a besoin de toi, sa douleur dite avec ses mots, ce que ça lui coûte, l'alternative qu'il envisageait. Bâti sur tes dernières ventes et tes ventes perdues. À utiliser quand la personne dit « fais mon offre », « fais mon fichier d'offre », « écris mon offre », « je n'arrive pas à expliquer ce que je vends », « aide-moi à poser mon offre », « mon offre ne se vend pas », « je veux que mon IA sache vendre mon offre », « j'arrive pas à expliquer ce que je fais », « mes prospects comprennent pas mon offre », « comment présenter mon offre », « je sais pas quoi mettre sur ma page de vente », « comment pitcher mon accompagnement », ou veut créer ou reprendre ce fichier."
 ---
 
 # Créer mon fichier d'offre

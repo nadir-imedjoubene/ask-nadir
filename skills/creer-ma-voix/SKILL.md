@@ -1,6 +1,6 @@
 ---
 name: creer-ma-voix
-description: "Mène l'atelier « Créer ma voix » d'Ask Nadir Pro, à la manière de Nadir : Rassembler des centaines de ses vrais messages et de ses appels, trier ce qu'elle a tapé elle-même, mesurer sa façon d'écrire contre celle d'un assistant, puis écrire son fichier de voix et sa banque d'exemples, éprouvés à l'aveugle. À utiliser quand la personne dit « fais ma voix », « écris comme moi », « mes textes sonnent IA », « fais mon style d'écriture », « mon assistant n'écrit pas comme moi », « apprends ma façon d'écrire à l'IA », « je veux que l'IA me ressemble », « fais mon ton », ou veut créer ou reprendre ce fichier."
+description: "Mène l'atelier « Créer ma voix » d'Ask Nadir Pro, à la manière de Nadir : Rassembler des centaines de ses vrais messages et de ses appels, trier ce qu'elle a tapé elle-même, mesurer sa façon d'écrire contre celle d'un assistant, puis écrire son fichier de voix et sa banque d'exemples, éprouvés à l'aveugle. À utiliser quand la personne dit « fais ma voix », « écris comme moi », « mes textes sonnent IA », « fais mon style d'écriture », « mon assistant n'écrit pas comme moi », « apprends ma façon d'écrire à l'IA », « je veux que l'IA me ressemble », « fais mon ton », « mes posts sonnent IA », « l'IA écrit pas comme moi », « mes messages font robot », « corrige le ton de mon message », ou veut créer ou reprendre ce fichier."
 ---
 
 # Créer ma voix

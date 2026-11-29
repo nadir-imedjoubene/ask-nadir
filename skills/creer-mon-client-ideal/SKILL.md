@@ -1,6 +1,6 @@
 ---
 name: creer-mon-client-ideal
-description: "Mène l'atelier « Décrire mon client idéal » d'Ask Nadir Pro, à la manière de Nadir : Remonter les semaines d'avant l'achat de tes vrais clients, de tes ventes perdues et de tes refus, pour décrire ton client idéal par le moment qui le fait acheter : déclencheur daté, phrase dite, alternative, décideur, confiance de chaque fiche. À utiliser quand la personne dit « fais mon client idéal », « fais mon ICP », « fais mon persona », « décris mon client idéal », « à qui je vends vraiment », « qui sont mes vrais clients », « trouve mon client idéal », « fais ma cible », ou veut créer ou reprendre ce fichier."
+description: "Mène l'atelier « Décrire mon client idéal » d'Ask Nadir Pro, à la manière de Nadir : Remonter les semaines d'avant l'achat de tes vrais clients, de tes ventes perdues et de tes refus, pour décrire ton client idéal par le moment qui le fait acheter : déclencheur daté, phrase dite, alternative, décideur, confiance de chaque fiche. À utiliser quand la personne dit « fais mon client idéal », « fais mon ICP », « fais mon persona », « décris mon client idéal », « à qui je vends vraiment », « qui sont mes vrais clients », « trouve mon client idéal », « fais ma cible », « je sais pas à qui je m'adresse », « qui est ma cible », « je parle à tout le monde », « pourquoi mes clients achètent », « je veux mieux cibler », ou veut créer ou reprendre ce fichier."
 ---
 
 # Décrire mon client idéal
