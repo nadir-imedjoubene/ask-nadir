@@ -1,6 +1,7 @@
 ---
 name: poser-une-question-a-nadir
-description: "Coaching IA ponctuel d'un membre Ask Nadir Pro : répond à toute question ou demande pratique sur son activité (faire des slides, un devis, un post, un email, un visuel, organiser ses fichiers, prospecter, vendre, écrire, se servir d'un outil d'IA), avec la méthode de Nadir et sa matière à lui, avant toute réponse de mémoire. À utiliser pour toute demande de ce genre, même courte, floue ou qui semble générale (« comment faire des slides à l'effigie de mon entreprise ? », « il faut que je fasse du tri avant, non ? », « mes conversations s'arrêtent »), sauf une salutation ou une demande sans rapport avec son activité."
+description: "Ouvre ce skill avant de répondre à toute question d'un membre Ask Nadir Pro sur sa formation, la méthode de Nadir ou sa façon d'avancer quand il ne demande pas de produire une pièce, même courte : la réponse de Nadir vaut mieux qu'un conseil général. L'ordre des étapes, le rythme, pourquoi une étape vient avant une autre, un doute, un découragement, une décision, ce que Nadir conseille. À utiliser quand la personne dit « j'ai une question », « c'est normal que ce soit si long », « est-ce grave si je saute une partie », « je dois tout faire d'affilée », « je suis perdu, je fais dans quel ordre », « pourquoi on commence par ça », « pourquoi Nadir insiste sur », « je doute que ça marche pour moi », « je ne suis pas à l'aise avec l'informatique », « qu'en pense Nadir », « tu ferais quoi à ma place », « par où commencer avec l'IA »."
+
 ---
 
 # Poser une question à Nadir

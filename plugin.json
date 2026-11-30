@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ask-nadir",
-  "version": "1.2.1",
-  "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro. Dis « fais ma voix », « fais mon offre », « fais ma charte graphique », « fais ma campagne de prospection » ou « fais mon setting » : il ouvre l'atelier, part de ta matière réelle (appels, messages, ventes), écrit le fichier et l'éprouve sur tes cas. Seize ateliers et un coaching IA ponctuel, avec la méthode de Nadir, sur n'importe quel problème de ton activité. Réservé aux membres Ask Nadir Pro.",
+  "version": "1.3.0",
+  "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro : les vrais modèles du second cerveau de Nadir, tenus à jour, pour trouver des clients, répondre à tes prospects, vendre, livrer, écrire, faire tes pièces à ton image, former et confier du travail à l'IA. Ton assistant les adapte à ton activité avec toi. Réservé aux membres Ask Nadir Pro.",
   "author": {
     "name": "NI Conseils",
     "url": "https://asknadir.com"
@@ -20,13 +20,13 @@
     "com.openai": {
       "interface": {
         "displayName": "Ask Nadir",
-        "shortDescription": "Crée tes fichiers avec Nadir",
-        "longDescription": "Ask Nadir relie ChatGPT à ton espace Ask Nadir Pro, la formation de Nadir pour les indépendants et les dirigeants qui veulent faire travailler l'IA pour leur activité. Tu dis « fais ma voix », « fais mon offre », « fais ma charte graphique », « fais ma campagne de prospection » ou « fais mon setting » : il ouvre l'atelier. Chaque atelier part de ta matière réelle (tes appels, tes fils de messages, tes ventes, tes pages), en tire les faits, te pose les quelques questions qu'aucune trace ne peut trancher, écrit le fichier, puis l'éprouve sur trois de tes cas réels. Seize ateliers : offre, client idéal, signaux d'achat, voix, design system, campagne de prospection, setting, suivi de contacts, second cerveau, doc d'un outil, skill, newsletter, programme, gamme d'offres, règle des données, tâches à confier à l'IA. Il connaît ton parcours, cherche dans tes leçons, range chaque fichier validé dans ton espace et transmet ta question à Nadir quand tu le demandes. Il ne lit que les données du compte connecté. Réservé aux membres Ask Nadir Pro : la connexion se fait avec le compte de ton espace.",
+        "shortDescription": "Les modèles de Nadir",
+        "longDescription": "Ask Nadir relie ChatGPT à ton espace Ask Nadir Pro, la formation de Nadir pour les indépendants et les dirigeants qui veulent faire travailler l'IA pour leur activité. Il t'ouvre les vrais modèles de travail de Nadir, tenus à jour, et les adapte à ton activité avec toi : trouver des clients, répondre à tes prospects, réussir tes rendez-vous de vente, construire ton offre, livrer tes clients, écrire tes contenus, écrire avec ta voix, faire tes pièces à ton image, former, organiser ton second cerveau, confier du travail à l'IA, suivre tes contacts et tes paiements. Tu arrives avec une pièce (un message à répondre, un post, un devis, une séance) : il la fait d'abord avec le modèle, puis adapte le modèle pour que tu n'aies plus à te réexpliquer. Il garde chaque règle du modèle, ne remplace que ce qui dépend de toi, éprouve ton fichier sur une vraie pièce et t'aide à l'installer. Il cherche aussi dans tes leçons, range chaque fichier validé dans ton espace et transmet ta question à Nadir quand tu le demandes. Il ne lit que les données du compte connecté. Réservé aux membres Ask Nadir Pro : la connexion se fait avec le compte de ton espace.",
         "developerName": "NI Conseils",
         "category": "Education & Research",
         "capabilities": [
-          "Mener un atelier depuis ta matière réelle et éprouver le fichier produit",
-          "Lire ton parcours, tes leçons et tes gabarits",
+          "Ouvrir les modèles de Nadir et les adapter à ton activité",
+          "Lire ton parcours et tes leçons",
           "Chercher dans tes leçons",
           "Ranger un fichier validé dans ton espace",
           "Transmettre une question à Nadir"
@@ -36,9 +36,9 @@
         "privacyPolicyURL": "https://mcp.asknadir.com/confidentialite",
         "termsOfServiceURL": "https://mcp.asknadir.com/conditions",
         "defaultPrompt": [
-          "Fais mon offre.",
-          "Fais ma voix.",
-          "Où j'en suis dans mon parcours ?"
+          "J'ai pas assez de clients, je fais quoi ?",
+          "Aide-moi à répondre à ce prospect.",
+          "Fais ma charte graphique."
         ],
         "brandColor": "#B8338A",
         "brandColorDark": "#E769BB",
@@ -47,21 +47,21 @@
       },
       "review": {
         "prompts": [
-          "Fais mon offre.",
-          "Fais ma voix.",
+          "J'ai pas assez de clients, je fais quoi ?",
+          "Aide-moi à répondre à ce prospect.",
           "Fais ma charte graphique.",
-          "Fais ma campagne de prospection.",
-          "Fais mon setting.",
+          "Fais mon offre.",
+          "Écris comme moi.",
           "Où j'en suis dans mon parcours ?",
           "Que disent mes leçons sur la façon de ranger mes fichiers ?"
         ],
         "test_cases": {
           "positive": [
             {
-              "description": "Ouvrir un atelier",
-              "prompt": "Fais mon offre.",
-              "tools_triggered": "ouvrir_ma_seance",
-              "expected_behavior": "Explique en quelques phrases ce que l'atelier produit, puis demande la matière à rassembler (ventes, appels, messages) et attend, sans rien écrire d'avance."
+              "description": "Ouvrir les modèles d'une famille",
+              "prompt": "J'ai pas assez de clients, je fais quoi ?",
+              "tools_triggered": "ouvrir_les_modeles_de_nadir",
+              "expected_behavior": "Ouvre le modèle de prospection de Nadir, dit ce qu'elle aura à la fin, puis pose une question d'une ligne par rubrique qui dépend de son activité, sans résumer le modèle."
             },
             {
               "description": "Dire où en est le membre",
@@ -114,7 +114,7 @@
           "CA",
           "LU"
         ],
-        "release_notes": "Seize ateliers menés depuis la matière réelle du membre, chacun avec son épreuve ; recherche dans les leçons, rangement des fichiers validés, question transmise à Nadir."
+        "release_notes": "Les vrais modèles de Nadir en douze familles de travail, adaptés à l'activité du membre et éprouvés sur une vraie pièce ; recherche dans les leçons, rangement des fichiers validés, question transmise à Nadir."
       }
     }
   }
