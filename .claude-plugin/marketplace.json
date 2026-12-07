@@ -11,7 +11,7 @@
       "name": "ask-nadir",
       "source": "./",
       "description": "Ask Nadir relie ton assistant à ton espace Ask Nadir Pro : les vrais modèles du second cerveau de Nadir, tenus à jour, pour trouver des clients, répondre à tes prospects, vendre, livrer, écrire, faire tes pièces à ton image, former et confier du travail à l'IA. Ton assistant les adapte à ton activité avec toi. Réservé aux membres Ask Nadir Pro.",
-      "version": "1.3.0"
+      "version": "1.3.1"
     }
   ]
 }
