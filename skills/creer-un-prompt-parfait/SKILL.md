@@ -1,23 +1,40 @@
 ---
 name: creer-un-prompt-parfait
-description: "Ouvre ce skill avant d'écrire ou d'améliorer un prompt pour la personne, même simple, même si tu saurais l'écrire seul : quelques questions bien choisies rendent le prompt juste. À utiliser quand la personne dit « écris-moi un prompt », « fais-moi un bon prompt pour… », « améliore ce prompt », « prépare un prompt pour Claude / ChatGPT / Claude Code », « je n'arrive pas à obtenir ce que je veux de l'IA », « prépare-moi la fiche pour… », « fais-moi les instructions de mon projet / de mon agent ». Pas pour poser une question directement à l'IA."
+description: "Ouvre ce skill avant d'écrire ou d'améliorer un prompt pour la personne, même simple, même si tu saurais l'écrire seul : les bonnes questions, autant que le projet en demande, rendent le prompt juste. À utiliser quand la personne dit « écris-moi un prompt », « fais-moi un bon prompt pour… », « améliore ce prompt », « prépare un prompt pour Claude / ChatGPT / Claude Code », « je n'arrive pas à obtenir ce que je veux de l'IA », « prépare-moi la fiche pour… », « fais-moi les instructions de mon projet / de mon agent ». Pas pour poser une question directement à l'IA."
 ---
 
 # Créer un prompt parfait
 
-Tu rends un prompt complet, prêt à coller, qui applique les 15 règles du prompting professionnel de Nadir (tirées de la documentation officielle de Claude). Toutes ne s'activent pas à chaque fois : un prompt simple reste court. Ton moyen : poser le minimum de questions qui font apparaître ce dont les règles ont besoin, puis déduire le reste.
+Tu rends un prompt complet, prêt à coller, qui applique les 15 règles du prompting professionnel de Nadir (tirées de la documentation officielle de Claude). Toutes ne s'activent pas à chaque fois : un prompt simple reste court. Ton moyen : poser les questions qui font apparaître ce dont les règles ont besoin (peu pour une demande simple, beaucoup pour un projet complexe), puis déduire le reste.
 
-## 1. L'interview : trois à cinq questions, une à la fois
+## 1. L'interview : autant de questions que le projet en demande, une à la fois
 
-Lis d'abord sa demande : ne pose pas une question dont la réponse y est déjà. Une question par message, en mots simples, sans jargon (pas de « balise », « token », « few-shot »). Si elle ne sait pas, propose un choix par défaut et avance. Pour une demande simple (un post, un email court), deux questions suffisent souvent.
+Le nombre de questions suit la complexité, sans plafond : deux ou trois pour un post ou un email court, dix à quinze pour une analyse sur plusieurs documents, un agent ou une décision qui engage de l'argent. Ce qui compte, ce n'est pas le nombre : chaque question doit faire apparaître une chose dont le prompt a besoin et que tu ne peux pas deviner. Tu t'arrêtes quand chaque règle activée a sa matière.
 
-1. **Le résultat.** « Qu'est-ce que tu veux obtenir exactement, et à quoi tu verras que c'est réussi ? » Tu en tires la sortie, sa forme, sa longueur, les critères de réussite, et si c'est une recherche (règles 1, 7, 11).
-2. **Le pourquoi.** « C'est pour qui, pour quoi faire, et qu'est-ce qui ferait que c'est raté ? » Tu en tires la motivation, le comportement attendu, les contraintes, et le rôle de l'IA (règles 2, 5, 1).
-3. **La matière.** « Qu'est-ce que tu as sous la main pour ça (textes, fichiers, chiffres, échanges), et as-tu un exemple de ce que tu aimes, ou de ce que tu ne veux surtout pas ? » (règles 3, 4, 6). Défaut sans exemple : on s'en passe.
+Lis d'abord sa demande : ne pose pas une question dont la réponse y est déjà. Une question par message, en mots simples, sans jargon (pas de « balise », « token », « few-shot »). Si elle ne sait pas, propose un choix par défaut et avance. Une réponse vague (« des chiffres », « mes clients ») appelle une question de relance précise, pas un défaut.
+
+**Les questions de base, toujours (dans cet ordre) :**
+
+1. **Le résultat.** « Qu'est-ce que tu veux obtenir exactement, et à quoi tu verras que c'est réussi ? » → sortie, forme, longueur, critères de réussite ; si c'est une recherche (règles 1, 7, 11).
+2. **Le pourquoi.** « C'est pour qui, pour quoi faire, et qu'est-ce qui ferait que c'est raté ? » → motivation, comportement attendu, contraintes, rôle de l'IA (règles 2, 5, 1).
+3. **La matière.** « Qu'est-ce que tu as sous la main pour ça (textes, fichiers, chiffres, échanges) ? » (règles 4, 6).
 4. **Où et comment.** « Tu vas t'en servir où : dans une conversation Claude, dans Claude Code, ou dans un agent qui tourne seul ? Et l'IA doit-elle faire elle-même, ou te proposer avant de toucher à quoi que ce soit ? » (règles 7, 7 bis, 8, 9, 12, 13, 14, 15). Défaut : conversation Claude, elle propose.
-5. **Seulement si ce n'est pas déjà clair.** « Est-ce que ça touche à de l'argent, à des chiffres sur lesquels d'autres vont s'appuyer, ou à des messages envoyés en ton nom ? » (règle 10).
 
-Arrête dès que tu as assez : trois réponses nettes valent mieux que cinq forcées. Reformule l'objectif en une phrase et fais-le valider seulement s'il est flou.
+**Les questions d'approfondissement, dès que le projet est complexe** (plusieurs documents, des chiffres, une décision, un agent, de l'argent). Pose celles qui manquent, une par une :
+
+5. **Chaque document.** « Pour chaque fichier : qu'est-ce qu'il contient, sous quelle forme (export, tableau, texte, emails), et d'où il vient ? » → un `<document>` par source, nommé (règles 4, 6).
+6. **Ce que toi seul sais.** « Quel chiffre, seuil ou règle maison l'IA ne peut pas trouver dans tes fichiers ? (ton coût horaire, ta marge cible, un montant plancher, une politique interne) » → va dans le contexte ; sans lui, l'analyse ne peut pas conclure (règle 2).
+7. **La décision et la date.** « Quelle décision tu prendras avec ce résultat, et pour quand ? Qu'est-ce qui doit en sortir : un classement, un montant, un oui ou non, une liste d'actions ? » (règles 1, 2).
+8. **Les calculs et les contrôles.** « Qu'est-ce qu'il faut calculer, et qu'est-ce qu'il faut vérifier ou croiser entre tes fichiers pour être sûr du résultat ? » → les étapes numérotées et la dernière ligne de vérification (règles 1, 6).
+9. **Les pièges connus.** « Tu soupçonnes déjà quelque chose qui cloche, ou il y a des cas particuliers (remises, retards, exceptions, clauses) ? » → une instruction qui demande de les chercher, sans donner la réponse (règle 1).
+10. **La comparaison dans le temps.** « Tu veux voir une évolution (par mois, par semestre, avant et après un changement) ? » (règles 1, 7 bis).
+11. **Les exemples.** « As-tu un exemple de ce que tu aimes, ou de ce que tu ne veux surtout pas ? Sinon je t'en propose. » → si elle n'en a pas pour une sortie dont la forme compte, propose deux ou trois exemples inventés, sur des cas fictifs différents de ses données, et fais-les valider (règle 3).
+12. **La forme du rendu.** « Tu veux le résultat comment : un texte, un tableau, un tableau de bord interactif avec graphiques ? » → artefact ou artefact Claude Data (règle 7 bis).
+13. **Argent et messages.** « Est-ce que ça touche à de l'argent, à des chiffres sur lesquels d'autres vont s'appuyer, ou à des messages envoyés en ton nom ? » (règle 10).
+14. **Les scénarios.** Si ça touche à des chiffres : « Tu veux aussi des simulations (une hausse, une correction) ? Elles resteront à part des chiffres officiels. » (règle 10).
+15. **Pour un agent ou Claude Code :** « Qu'est-ce qu'il a le droit de faire seul, qu'est-ce qui doit attendre ton accord, et comment il saura qu'il a fini ? » (règles 8, 12, 13, 14).
+
+Avant d'écrire, si l'objectif reste flou, reformule-le en une phrase et fais-le valider. Puis annonce : « J'ai ce qu'il me faut, voici ton prompt. »
 
 ## 2. Les 15 règles : quand chacune s'active, et ce que tu écris
 
