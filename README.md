@@ -19,6 +19,8 @@ Le plugin t'ouvre les vrais modèles du second cerveau de Nadir, tenus à jour, 
 - **Confier du travail à l'IA**
 - **Suivre mes contacts et mes paiements**
 
+Tu peux aussi lui demander d'écrire un prompt : il te pose trois à cinq questions et te rend un prompt prêt à coller, qui applique les 15 règles du prompting professionnel.
+
 Tu peux aussi lui poser une question sur la méthode : il cherche dans tes leçons et te répond à partir d'elles. Quand la réponse n'y est pas, il te propose de transmettre ta question à Nadir.
 
 ## Pour qui
